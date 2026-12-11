@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="USAirTickets Emblem">
+  <defs>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A192F" />
+      <stop offset="100%" stop-color="#132D54" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C16C" />
+      <stop offset="50%" stop-color="#C89B3C" />
+      <stop offset="100%" stop-color="#A87E26" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="10" fill="url(#navyGrad)" stroke="url(#goldGrad)" stroke-width="1.5" />
+  <path d="M12 29.5L36.5 14.5L26.5 34.5L22.8 27.2L12 29.5Z" fill="url(#goldGrad)" />
+  <path d="M22.8 27.2L36.5 14.5L20.5 24.4L12 29.5L22.8 27.2Z" fill="#FFFFFF" fill-opacity="0.92" />
+  <path d="M14 35.5C19.5 34.2 26.8 34.2 34 36.2" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" fill="none" />
+</svg>

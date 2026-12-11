@@ -1,0 +1,6 @@
+{
+  "name": "USAirTickets",
+  "description": "Independent phone-based flight travel assistance, itinerary guidance, and travel support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
